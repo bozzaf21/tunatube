@@ -16,6 +16,11 @@ const BANNED_PATTERNS = [
     msg: "Do not suppress lint/compiler warnings. Fix the underlying issue at its root cause.",
   },
   {
+    regex: /android\.resource:\/\/[^"']+\/raw\//,
+    allowIn: [],
+    msg: "Use 'raw://<name>' in shared models and resolve via RawResourceDataSource.buildRawResourceUri(R.raw.<name>) in Android code.",
+  },
+  {
     regex: /\/\/\s*(TODO|FIXME|HACK|XXX|LATER|workaround)\b/i,
     allowIn: [],
     msg: "Remove excuse/placeholder comments. Implement the clean fix or document a calibrated limit with 'shortcut: <limit>, <when to upgrade>'.",

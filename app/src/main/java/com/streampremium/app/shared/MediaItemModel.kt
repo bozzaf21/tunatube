@@ -17,7 +17,7 @@ object SampleCatalog {
             channel = "Local Studio",
             category = "Ambient",
             durationSec = 12,
-            uri = "android.resource://com.streampremium.app/raw/sample_ocean",
+            uri = "raw://sample_ocean",
         ),
         MediaItemModel(
             id = "sample-2",
@@ -25,7 +25,7 @@ object SampleCatalog {
             channel = "Local Studio",
             category = "Music",
             durationSec = 10,
-            uri = "android.resource://com.streampremium.app/raw/sample_ember",
+            uri = "raw://sample_ember",
         ),
         MediaItemModel(
             id = "sample-3",
@@ -33,7 +33,7 @@ object SampleCatalog {
             channel = "Local Studio",
             category = "Nature",
             durationSec = 14,
-            uri = "android.resource://com.streampremium.app/raw/sample_aurora",
+            uri = "raw://sample_aurora",
         ),
     )
 }
