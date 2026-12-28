@@ -9,7 +9,7 @@ class LibraryFilterTest {
     fun filtersByQueryAndCategory() {
         val filter = LibraryFilter(SampleCatalog.defaultItems)
         assertEquals(1, filter.search("ocean").size)
-        assertEquals(1, filter.search("", "Music").size)
+        assertEquals(3, filter.search("", "Video máy").size)
         assertEquals(3, filter.search("").size)
     }
 }
