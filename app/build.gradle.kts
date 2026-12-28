@@ -59,9 +59,6 @@ dependencies {
     implementation(libs.androidx.media3.ui)
     implementation(libs.androidx.media3.session)
     implementation(libs.androidx.media3.datasource)
-    implementation(libs.coil.compose)
-    implementation(libs.youtube.player.core)
-    implementation(libs.kotlinx.coroutines.android)
 
     testImplementation(libs.junit)
 }
